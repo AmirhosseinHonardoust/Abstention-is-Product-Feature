@@ -10,7 +10,7 @@
 ![Status](https://img.shields.io/badge/Article-Longform-success)
 
 </div>
-
+ 
 Most teams treat abstention like a stain on model quality:
 
 * “The model refused.”
